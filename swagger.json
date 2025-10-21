@@ -1,0 +1,494 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "API de prueba",
+    "description": "Esta es una prueba de swagger",
+    "version": "1.0.0"
+  },
+  "host": "localhost:3690",
+  "basePath": "/",
+  "schemes": [
+    "http"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/usuarios": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/productos": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/Best-productos": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/proyecto/guardarRegistro": {
+      "post": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "nombre": {
+                  "example": "any"
+                },
+                "descripcion": {
+                  "example": "any"
+                },
+                "status": {
+                  "example": "any"
+                },
+                "costo": {
+                  "example": "any"
+                },
+                "imagen": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/proyecto/listarproyectos": {
+      "get": {
+        "description": "",
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/proyecto/buscarProyecto/{id}": {
+      "get": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/proyecto/eliminarProyecto/{id}": {
+      "delete": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/proyecto/actualizarProyecto/{id}": {
+      "patch": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "nombre": {
+                  "example": "any"
+                },
+                "descripcion": {
+                  "example": "any"
+                },
+                "status": {
+                  "example": "any"
+                },
+                "costo": {
+                  "example": "any"
+                },
+                "imagen": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/alumno/AlumnoRegistro": {
+      "post": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Nombre": {
+                  "example": "any"
+                },
+                "Apellido_M": {
+                  "example": "any"
+                },
+                "Apellido_P": {
+                  "example": "any"
+                },
+                "Matricula": {
+                  "example": "any"
+                },
+                "Curp": {
+                  "example": "any"
+                },
+                "Foto": {
+                  "example": "any"
+                },
+                "Nombre_Padre": {
+                  "example": "any"
+                },
+                "Nombre_Madre": {
+                  "example": "any"
+                },
+                "Telefono_Estudiante": {
+                  "example": "any"
+                },
+                "Telefono_Madre": {
+                  "example": "any"
+                },
+                "Telefono_Padre": {
+                  "example": "any"
+                },
+                "Carrera": {
+                  "example": "any"
+                },
+                "Cuatrimeste": {
+                  "example": "any"
+                },
+                "Becado": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/automovil/RegistrarAutomovil": {
+      "post": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Marca": {
+                  "example": "any"
+                },
+                "Modelo": {
+                  "example": "any"
+                },
+                "Año": {
+                  "example": "any"
+                },
+                "Color": {
+                  "example": "any"
+                },
+                "Placas": {
+                  "example": "any"
+                },
+                "Numero_Serie": {
+                  "example": "any"
+                },
+                "Nombre_Propietario": {
+                  "example": "any"
+                },
+                "Apellido_Paterno": {
+                  "example": "any"
+                },
+                "Apellido_Materno": {
+                  "example": "any"
+                },
+                "Telefono": {
+                  "example": "any"
+                },
+                "Direccion": {
+                  "example": "any"
+                },
+                "Tipo_Servicio": {
+                  "example": "any"
+                },
+                "Fecha_Ingreso": {
+                  "example": "any"
+                },
+                "Fecha_Salida": {
+                  "example": "any"
+                },
+                "Estatus": {
+                  "example": "any"
+                },
+                "Observaciones": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/producto/RegistrarProducto": {
+      "post": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "nombre": {
+                  "example": "any"
+                },
+                "categoria": {
+                  "example": "any"
+                },
+                "marca": {
+                  "example": "any"
+                },
+                "modelo": {
+                  "example": "any"
+                },
+                "numero_serie": {
+                  "example": "any"
+                },
+                "descripcion": {
+                  "example": "any"
+                },
+                "precio_unitario": {
+                  "example": "any"
+                },
+                "moneda": {
+                  "example": "any"
+                },
+                "descuento": {
+                  "example": "any"
+                },
+                "garantia_meses": {
+                  "example": "any"
+                },
+                "cantidad": {
+                  "example": "any"
+                },
+                "almacen": {
+                  "example": "any"
+                },
+                "disponible": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/v1/pelicula/PeliculaRegistro": {
+      "post": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Titulo": {
+                  "example": "any"
+                },
+                "Descripcion": {
+                  "example": "any"
+                },
+                "Genero": {
+                  "example": "any"
+                },
+                "Duracion_Minutos": {
+                  "example": "any"
+                },
+                "Clasificacion": {
+                  "example": "any"
+                },
+                "Año_Estreno": {
+                  "example": "any"
+                },
+                "Idioma": {
+                  "example": "any"
+                },
+                "Subtitulos": {
+                  "example": "any"
+                },
+                "Portada": {
+                  "example": "any"
+                },
+                "Director": {
+                  "example": "any"
+                },
+                "Reparto": {
+                  "example": "any"
+                },
+                "Productora": {
+                  "example": "any"
+                },
+                "Pais_Origen": {
+                  "example": "any"
+                },
+                "Disponible": {
+                  "example": "any"
+                },
+                "Fecha_Ingreso": {
+                  "example": "any"
+                },
+                "Veces_Rentada": {
+                  "example": "any"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Bad Request"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    }
+  }
+}
